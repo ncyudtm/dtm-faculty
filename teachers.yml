@@ -1,0 +1,23 @@
+# ============================================================
+#  學術研究成果頁：老師名單
+#  - 每位老師的成果頁網址 = 統一網址 / 老師代號，例如  …/A0913
+#  - 老師代號 = eres（研究成果資料庫代碼，網址最後 thrid= 後面那串）
+#  - page_url 是 CMS 上該老師的個人頁，成果頁左上角會放「回個人頁」連結（可留空）
+# ============================================================
+site:
+  title: 國立嘉義大學 科技管理學系暨研究所
+  dept_url: https://website.ncyu.edu.tw/dtm
+  public_url: ""   # 若之後申請到學校子網域（例如 https://pubs.xxx.ncyu.edu.tw/），填在這裡，網址清單才會顯示正確網址
+
+teachers:
+  - {name: 李振宇, title: 教授兼系主任, eres: A0913, page_url: "https://website.ncyu.edu.tw/dtm/Contents?nodeId=57429"}
+  - {name: 王明妤, title: 教授,         eres: A0675, page_url: "https://website.ncyu.edu.tw/dtm/Contents?nodeId=57426"}
+  - {name: 盧永祥, title: 教授,         eres: A0662, page_url: "https://website.ncyu.edu.tw/dtm/Contents?nodeId=57430"}
+  - {name: 黃翠瑛, title: 副教授,       eres: A0206, page_url: "https://website.ncyu.edu.tw/dtm/Contents?nodeId=57431"}
+  - {name: 劉耀中, title: 副教授,       eres: A0385, page_url: "https://website.ncyu.edu.tw/dtm/Contents?nodeId=57432"}
+  - {name: 張景行, title: 副教授,       eres: A0770, page_url: "https://website.ncyu.edu.tw/dtm/Contents?nodeId=57433"}
+  - {name: 沈永祺, title: 副教授,       eres: A0780, page_url: "https://website.ncyu.edu.tw/dtm/Contents?nodeId=57425"}
+  - {name: 陳鈺淳, title: 副教授,       eres: A0983, page_url: ""}   # 九宮格連到個人網站，沒有 CMS 個人頁
+  - {name: 陳怡安, title: 助理教授,     eres: A0954, page_url: "https://website.ncyu.edu.tw/dtm/Contents?nodeId=62112"}
+  - {name: 廖宜君, title: 助理教授,     eres: A0997, page_url: "https://website.ncyu.edu.tw/dtm/Contents?nodeId=64474"}
+  - {name: 李俊彥, title: 榮譽教授,     eres: A0496, page_url: "https://website.ncyu.edu.tw/dtm/Contents?nodeId=64102"}  # nodeId 來自交接檔的首頁卡片，待確認
