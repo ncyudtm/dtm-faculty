@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026/12/14",
+ "fetched_at": "2026/12/21",
  "sections": [
   {
    "name": "期刊論文",
@@ -291,8 +291,16 @@
   },
   {
    "name": "學術活動",
-   "total": "37",
+   "total": "38",
    "items": [
+    {
+     "title": "International Journal of Emerging Markets",
+     "badge": "",
+     "lines": [
+      "學術期刊論文審查，擔任SSCI期刊審查委員(review of IJOEM-06-2026-xxxx.R2 for International Journal of Emerging Markets)"
+     ],
+     "year": "2026"
+    },
     {
      "title": "International Journal of Emerging Markets",
      "badge": "",
